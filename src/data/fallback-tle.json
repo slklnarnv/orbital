@@ -1,7 +1,7 @@
 {
   "_comment": "Fallback TLE for ISS (NORAD 25544). Refresh before each release with `npm run refresh:tle`. Used when CelesTrak is unreachable and IndexedDB cache is empty. Accuracy degrades after ~7 days from TLE epoch.",
-  "line1": "1 25544U 98067A   26333.91047677  .00004590  00000+0  89404-4 0  9994",
-  "line2": "2 25544  51.6309 199.9514 0007436  78.8818 281.3006 15.49655675597446",
-  "epoch": "2026-11-29T21:51:05Z",
+  "line1": "1 25544U 98067A   26337.90866171  .00006438  00000+0  12190-3 0  9995",
+  "line2": "2 25544  51.6310 180.1497 0007372  92.8449 267.3383 15.49704486598061",
+  "epoch": "2026-12-03T21:48:28Z",
   "source": "fallback"
 }
